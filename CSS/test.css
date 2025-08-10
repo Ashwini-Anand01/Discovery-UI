@@ -1,0 +1,170 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: "Segoe UI", sans-serif;
+  background-color: black;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* Split Screen Container */
+.split-container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+}
+
+/* ---------------- LEFT PANEL ---------------- */
+.left-panel {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Top (30%) */
+.left-top {
+  flex: 3;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #111;
+  padding: 40px 30px;
+  text-align: center;
+}
+
+.left-top h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.left-top .thin {
+  font-weight: 300;
+}
+
+.left-top .desc {
+  font-size: 20px;
+  margin-top: 16px;
+  max-width: 500px;
+  color: #ccc;
+}
+
+/* Bottom (70%) */
+.left-bottom {
+  flex: 7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: black;
+}
+
+.left-bottom img {
+  max-height: 100%;
+  object-fit: contain;
+  width: 600px;
+  padding-bottom: 80px;
+}
+
+/* ---------------- RIGHT PANEL ---------------- */
+.right-half {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #111;
+}
+
+/* Inner container split horizontally (row) */
+.right-content-wrapper {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: 50vh;
+}
+
+/* Info section (40% width) */
+.info-panel {
+  width: 40%;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.weather, .location, .scroll-buttons {
+  margin-bottom: 20px;
+  font-size: 1.4rem;
+}
+
+.location h3 {
+  font-size: 2.2rem;
+  margin-bottom: 5px;
+}
+
+.location p {
+  font-size: 1.1rem;
+  color: #aaa;
+}
+
+/* Image section (60% width) */
+.image-panel {
+  width: 60%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-right: 20px;
+}
+
+.image-panel img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* Arrows */
+.arrow {
+  font-size: 2rem;
+  cursor: pointer;
+  margin: 0 10px;
+  transition: transform 0.3s ease;
+}
+
+.arrow:hover {
+  transform: scale(1.2);
+  color: #ccc;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width: 1024px) {
+  .split-container {
+    flex-direction: column;
+  }
+
+  .left-panel,
+  .right-half {
+    width: 100%;
+    height: auto;
+  }
+
+  .right-content-wrapper {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .info-panel, .image-panel {
+    width: 100%;
+    height: auto;
+  }
+
+  .image-panel img {
+    height: 250px;
+  }
+}

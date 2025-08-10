@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lands of Discovery</title>
+  <link rel="stylesheet" href="/CSS/test.css"/>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+  <div class="split-container">
+  <!-- Left Half -->
+  <div class="left-panel">
+  <div class="left-top">
+    <h1><span class="thin">Lands of</span><br/><span class="bold">Discovery</span></h1>
+    <p class="desc">
+      A world away from the day-to-day. Your escape. Your world.<br />
+      Explore the map below and take a journey to our communities.
+    </p>
+  </div>
+  <div class="left-bottom">
+    <img src="/Assets/The_Earth_seen_from_Apollo_17.jpg" alt="Earth" />
+  </div>
+</div>
+
+  <!-- Right Half -->
+  <div class="right-half">
+  <div class="right-content-wrapper">
+    <div class="info-panel">
+      <!-- Temp, Wind, Direction -->
+      <div class="weather">
+        <span id="temp">--</span> |
+        <span id="wind">--</span> |
+        <span id="direction">--</span>
+      </div>
+      <div class="location">
+        <h3 id="location-name">Loading...</h3>
+        <p id="coordinates">--</p>
+      </div>
+      <div class="scroll-buttons">
+        <span id="prevBtn" class="arrow">&#8592;</span>
+        <span id="nextBtn" class="arrow">&#8594;</span>
+      </div>
+    </div>
+    <div class="image-panel">
+      <img id="location-image" src="" alt="Location Image" />
+    </div>
+  </div>
+</div>
+
+
+  <script src="/JS/test.js"></script>
+</body>
+</html>
